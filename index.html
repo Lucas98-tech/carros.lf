@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=League+Gothic&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>FP Sellection</title>
+  </head>
+  <body>
+    <header>
+      <img src="./img/logo.png" alt="logo fp" />
+      <nav>
+        <ul>
+          <li>Home</li>
+          <li>Carros</li>
+          <li>Fale conosco</li>
+        </ul>
+      </nav>
+    </header>
+
+    <section class="container">
+      <div class="list">
+        <div class="item active">
+          <div class="car-img">
+            <img src="./img/1.png" alt="imagem carro" />
+          </div>
+          <div class="content">
+            <p class="car-information">Único Dono</p>
+            <h2>911 Turbo</h2>
+            <p class="description">
+              O Porsche 911 é um carro desportivo produzido pela alemã Porsche AG de Stuttgart, 
+              Alemanha desde 1964. O modelo está em constante evolução desde seu lançamento em 1963 no Salão de Frankfurt, 
+              com o nome de 901. Mecanicamente ele se destaca por ter motor traseiro e até o modelo 993, em 1998, refrigeração a ar.
+               Na realidade, apenas a versão Turbo da família 993 continuou com o motor arrefecido a ar por mais um ano, depois que, em meados de 1997, na chamada família 996, 
+               o motor de aspiração natural das demais versões foi substituído por outro com arrefecimento a líquido, mantida a arquitetura 6-cilindros boxer.
+            </p>
+            <button class="information">Saiba Mais</button>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="car-img">
+            <img src="./img/2.png" alt="imagem carro" />
+          </div>
+          <div class="content">
+            <p class="car-information">Conversível</p>
+            <h2>Ferrari</h2>
+            <p class="description">
+              A Ferrari 458 Italia é um modelo esportivo de motor central produzido pela Ferrari.
+               Suas primeiras fotos foram divulgadas pela Ferrari em 28 de julho de 2009 e foi apresentado ao público no Salão do Automóvel de Frankfurt em setembro do mesmo ano. 
+               É o sucessor do Ferrari F430 e em 2015 foi substituído pelo Ferrari 488 GTB, que foi revelado no Salão Internacional do Automóvel de Genebra em março de 2015
+            </p>
+            <button class="information">Saiba Mais</button>
+          </div>
+        </div>
+
+        <div class="item">
+          <div class="car-img">
+            <img src="./img/3.png" alt="imagem carro" />
+          </div>
+          <div class="content">
+            <p class="car-information">2015</p>
+            <h2>Lamborghini</h2>
+            <p class="description">
+              O Lamborghini Gallardo é um modelo esportivo produzido pela fabricante italiana Lamborghini entre 2003 e novembro de 2013.
+               É o primeiro modelo da marca equipado com motor V10, produzindo 520 cv de potência. No Salão de Genebra de 2007 foi lançada a versão Superleggera,
+                com 10 cv a mais e 100 kg a menos. Em 2005 foi considerado pela revista Car Design News um dos dez carros mais belos do mundo, e um dos três feitos por Giorgetto Giugiaro que está nesta lista, 
+                foi sucedido pelo Lamborghini Huracán.
+            </p>
+            <button class="information">Saiba Mais</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="arrows">
+        <button id="prev"><img src="./img/arrow.png" alt="seta esquerda" /></button>
+        <button id="next"><img src="./img/arrow.png" alt="seta direita" /></button>
+      </div>
+
+      <div class="indicators">
+        <div class="number">01</div>
+        <ul>
+          <li class="active"></li>
+          <li></li>
+          <li></li>
+        </ul>
+      </div>
+    </section>
+
+    <script src="./scripts.js"></script>
+  </body>
+</html>
