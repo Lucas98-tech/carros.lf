@@ -10,7 +10,14 @@ let active = 0
 let firstPosition = 0
 let lastPosition = items.length - 1
 
+function atualizarInteracao() {
+     items.forEach((item, indice) => { item.inert = indice !== active })
+}
+
+atualizarInteracao()
+
 function setSlider() {
+     atualizarInteracao()
 
      let itemOld = container.querySelector('.list .item.active')
       itemOld.classList.remove('active')
